@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 from auth.models import User
-from auth.schemas import UserCreate,UserResponse
-from fastapi import APIRouter, Depends,HTTPException
+from auth.schemas import UserCreate
+from fastapi import HTTPException
 from auth.hashing import hash_pass
 
 def create_user(db: Session , user_data : UserCreate):

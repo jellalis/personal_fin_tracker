@@ -1,15 +1,14 @@
 from logging.config import fileConfig
 
 
-from sqlalchemy import pool
-from sqlalchemy import pool, create_engine
+from sqlalchemy import create_engine
 from alembic import context
 from core.config import settings
 from db.database import Base
-import auth.models
-import transactions.models
-import categories.models
-import budget.models
+import auth.models  # noqa: F401 — side effect: registers table so autogenerate sees it
+import transactions.models  # noqa: F401 — side effect: registers table so autogenerate sees it
+import categories.models  # noqa: F401 — side effect: registers table so autogenerate sees it
+import budget.models  # noqa: F401 — side effect: registers table so autogenerate sees it
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.

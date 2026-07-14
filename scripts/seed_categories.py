@@ -6,7 +6,7 @@
 from categories.crud import create_category
 from categories.schemas import CategoryCreate
 from db.database import SessionLocal
-import auth.models  # ← importing this registers the 'users' table with SQLAlchemy's metadata
+import auth.models  # noqa: F401 — importing this registers the 'users' table with SQLAlchemy's metadata
                     # Required because Category has a ForeignKey to users.id — SQLAlchemy
                     # needs to know about the users table before it can insert into categories
 

@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, Boolean,Numeric
+from sqlalchemy import Column, Integer, String, Numeric
 from db.database import Base
 from sqlalchemy import ForeignKey
 

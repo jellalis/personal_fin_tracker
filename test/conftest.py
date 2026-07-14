@@ -3,10 +3,10 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
 from db.database import Base
-from auth.models import User
-from budget.models import Budget
-from categories.models import Category
-from transactions.models import Transaction
+from auth.models import User  # noqa: F401 — side effect: registers table with SQLAlchemy metadata
+from budget.models import Budget  # noqa: F401 — side effect: registers table with SQLAlchemy metadata
+from categories.models import Category  # noqa: F401 — side effect: registers table with SQLAlchemy metadata
+from transactions.models import Transaction  # noqa: F401 — side effect: registers table with SQLAlchemy metadata
 from main import app
 from db.database import get_db
 from starlette.testclient import TestClient
