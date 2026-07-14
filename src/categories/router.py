@@ -1,7 +1,7 @@
-from categories.crud import create_category, get_categories, get_category, delete_category, get_categ_or_404
-from categories.schemas import CategoryBase, CategoryResponse, CategoryCreate
+from categories.crud import create_category, get_categories, delete_category, get_categ_or_404
+from categories.schemas import CategoryResponse, CategoryCreate
 from sqlalchemy.orm import Session
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends
 from db.database import get_db
 
 # oauth2_scheme extracts the Bearer token from the Authorization header on every request

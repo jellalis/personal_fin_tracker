@@ -1,4 +1,4 @@
-from auth.crud import create_user, delete_user, update_user, get_user, get_user_by_email, get_user_or_404
+from auth.crud import create_user, delete_user, update_user, get_user_by_email, get_user_or_404
 from auth.schemas import UserCreate, UserResponse
 from sqlalchemy.orm import Session
 from fastapi import APIRouter, Depends, HTTPException

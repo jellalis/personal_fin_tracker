@@ -18,7 +18,7 @@ def get_categories(db: Session, user_id):
     # or_() builds a SQL OR condition — equivalent to: WHERE user_id = <id> OR user_id IS NULL
     # This gives every user their own categories plus the shared default ones
     categories = db.query(Category).filter(
-        or_(Category.user_id == user_id, Category.user_id == None)
+        or_(Category.user_id == user_id, Category.user_id.is_(None))
     ).all()
     return categories
 

@@ -26,9 +26,9 @@ def test_create_user_duplicate_email(db):
         
     )
     
-    created=create_user(db,user_data)
+    create_user(db,user_data)
     with pytest.raises(HTTPException) as exc_info:
-        created=create_user(db,user_data)
+        create_user(db,user_data)
     assert exc_info.value.status_code==409
 
 

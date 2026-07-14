@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta,timezone
-from jose import jwt
+from jose import jwt, JWTError
 from core.config import settings
 from fastapi import HTTPException
 from fastapi.security import OAuth2PasswordBearer
@@ -33,7 +33,7 @@ def verify_tok(token_key:str):
         # 2. Checks the expiration (is the token still valid?)
         # If either check fails, it raises an exception caught below
         decod_tok=jwt.decode(token_key,settings.SECRET_KEY,algorithms=["HS256"])
-    except:
+    except JWTError:
         raise HTTPException(status_code=401, detail="no token")
     # Returns the decoded payload dict, e.g. {"sub": "1", "exp": 1234567890}
     return decod_tok
