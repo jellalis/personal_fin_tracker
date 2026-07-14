@@ -5,10 +5,9 @@ off-the-shelf apps lock your data behind subscriptions with no programmatic acce
 
 This is a production-ready REST API for personal finance management — track income
 and expenses, organise them into categories, and own your data completely.
-Built with FastAPI and PostgreSQL, with JWT authentication, full test coverage, and CI/CD.
+Built with FastAPI and PostgreSQL, with JWT authentication and automated tests.
 
-> 🔗 **Live API:** https://personal-fin-tracker-elq3.onrender.com
-> 📖 **Interactive Docs (Swagger):** https://personal-fin-tracker-elq3.onrender.com/docs
+> 🔗 **Live API (Swagger docs):** https://personal-fin-tracker-elq3.onrender.com/docs
 
 ---
 
