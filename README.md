@@ -1,4 +1,5 @@
 # 💰 Personal Finance Tracker API
+[![CI](https://github.com/jellalis/personal_fin_tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/jellalis/personal_fin_tracker/actions/workflows/ci.yml)
 
 Most people don't know where their money goes. Spreadsheets are cumbersome, and
 off-the-shelf apps lock your data behind subscriptions with no programmatic access.
@@ -281,7 +282,7 @@ Tests use an SQLite in-memory database — no Docker needed to run the test suit
 | Categories CRUD + routing + seeding | ✅ Complete |
 | Transactions CRUD + routing | ✅ Complete |
 | Expanded test coverage | 🔄 In Progress |
-| CI/CD (GitHub Actions) | 🔲 Planned |
+| CI/CD (GitHub Actions) | ✅ Complete |
 | Live deployment (Render + Neon) | ✅ Complete |
 | Budgets CRUD + routing | 🔲 Planned |
 
