@@ -9,6 +9,13 @@ name : CI
 jobs:
   lint-and-test:
     runs-on: ubuntu-latest
+    env:
+      POSTGRES_USER: ci_user
+      POSTGRES_PASSWORD: ci_password
+      POSTGRES_DB: ci_db
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: "5432"
+      SECRET_KEY: ci-test-secret-key
     steps:
       - uses: actions/checkout@v7
       - name: Set up Python
@@ -24,7 +31,7 @@ jobs:
 
       - name: Run tests
         run: pytest test/ -v
-        
+
   docker-build:
     runs-on: ubuntu-latest
     steps:
